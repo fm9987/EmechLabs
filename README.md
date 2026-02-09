@@ -1,1 +1,2 @@
-This is all the code I have used to do data analysis for the Labs in Emech
+# EmechLabs
+This is all the code used for the data analysis on the Emech labs
